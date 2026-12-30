@@ -1,6 +1,6 @@
-MAPEO GEOLÓGICO · PAQUETE PWA
+ANOLITH MAP · PAQUETE PWA
 
-Contenido: index.html (app protegida con usuario y contraseña), manifest.webmanifest, sw.js, icon-192.png, icon-512.png, .nojekyll
+Contenido: index.html (app protegida con usuario y contraseña), manifest.webmanifest, sw.js, icon-192.png, icon-512.png, icon-maskable-512.png, .nojekyll
 
 PUBLICAR EN GITHUB PAGES
 1. Crea un repositorio en GitHub (nombre p. ej. mapeo).

@@ -1,7 +1,7 @@
 {
- "name": "Mapeo Geológico",
- "short_name": "Mapeo",
- "description": "Mapeo geológico estructural a escala fija",
+ "name": "Anolith Map",
+ "short_name": "Anolith Map",
+ "description": "Mapeo geológico estructural subterráneo a escala fija",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
@@ -10,8 +10,8 @@
   "standalone"
  ],
  "orientation": "any",
- "background_color": "#eef0ea",
- "theme_color": "#17695a",
+ "background_color": "#15181c",
+ "theme_color": "#15181c",
  "lang": "es",
  "icons": [
   {
@@ -27,7 +27,7 @@
    "purpose": "any"
   },
   {
-   "src": "icon-512.png",
+   "src": "icon-maskable-512.png",
    "sizes": "512x512",
    "type": "image/png",
    "purpose": "maskable"
